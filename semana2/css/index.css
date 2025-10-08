@@ -1,0 +1,26 @@
+html{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.input-container {
+    margin-bottom: 20px;
+}
+.input-container label {
+    display: inline-block;
+    width: 150px;
+}
+.input-container input {
+    display: inline-block;
+    height: 25px;
+}
+button{
+    background: blue;
+    color: white;
+    width: 150px;
+    height: 30px;
+}
+button:hover{
+    background: lightslategray;
+}
+.input-error{
+    border:2px solid red;
+}
